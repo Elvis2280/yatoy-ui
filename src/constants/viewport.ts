@@ -1,0 +1,1 @@
+export const MAX_MOBILE_VIEWPORT_WIDTH = 480

@@ -1,0 +1,96 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+:root {
+  color-scheme: light;
+
+  --yatoy-primary: #6366f1;
+  --yatoy-primary-hover: #4f46e5;
+  --yatoy-primary-active: #4338ca;
+  --yatoy-primary-light: #818cf8;
+  --yatoy-primary-subtle: #eef2ff;
+  --yatoy-primary-muted: #c7d2fe;
+  --yatoy-primary-dark: #312e81;
+  --yatoy-background: #f8fafc;
+  --yatoy-surface: #ffffff;
+  --yatoy-surface-subtle: #f1f5f9;
+  --yatoy-text-primary: #0f172a;
+  --yatoy-text-secondary: #475569;
+  --yatoy-text-muted: #64748b;
+  --yatoy-text-disabled: #94a3b8;
+  --yatoy-border: #e2e8f0;
+  --yatoy-border-strong: #cbd5e1;
+  --yatoy-danger: #ef4444;
+  --yatoy-shadow-xs: 0 1px 2px rgb(15 23 42 / 0.04);
+  --yatoy-shadow-lg: 0 12px 32px rgb(15 23 42 / 0.12);
+
+  --background: var(--yatoy-background);
+  --foreground: var(--yatoy-text-primary);
+  --card: var(--yatoy-surface);
+  --card-foreground: var(--yatoy-text-primary);
+  --popover: var(--yatoy-surface);
+  --popover-foreground: var(--yatoy-text-primary);
+  --primary: var(--yatoy-primary);
+  --primary-foreground: var(--yatoy-surface);
+  --secondary: var(--yatoy-surface-subtle);
+  --secondary-foreground: var(--yatoy-text-secondary);
+  --muted: var(--yatoy-surface-subtle);
+  --muted-foreground: var(--yatoy-text-muted);
+  --accent: var(--yatoy-surface-subtle);
+  --accent-foreground: var(--yatoy-text-primary);
+  --destructive: var(--yatoy-danger);
+  --border: var(--yatoy-border);
+  --input: var(--yatoy-border-strong);
+  --ring: var(--yatoy-primary);
+  --radius: 0.5rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--yatoy-primary-hover);
+  --color-primary-active: var(--yatoy-primary-active);
+  --color-primary-light: var(--yatoy-primary-light);
+  --color-primary-subtle: var(--yatoy-primary-subtle);
+  --color-primary-muted: var(--yatoy-primary-muted);
+  --color-primary-dark: var(--yatoy-primary-dark);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-display: Inter, 'SF Pro Display', 'SF Pro Text', system-ui, sans-serif;
+  --font-sans: Inter, 'SF Pro Display', 'SF Pro Text', system-ui, sans-serif;
+  --shadow-xs: var(--yatoy-shadow-xs);
+  --shadow-lg: var(--yatoy-shadow-lg);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    background: var(--yatoy-background);
+  }
+
+  body {
+    @apply bg-background m-0 min-w-[320px] font-sans antialiased;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
