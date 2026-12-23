@@ -22,6 +22,7 @@
   --yatoy-border: #334155;
   --yatoy-border-strong: #475569;
   --yatoy-danger: #ef4444;
+  --yatoy-warning: #f59e0b;
   --yatoy-shadow-xs: 0 1px 2px rgb(0 0 0 / 0.3);
   --yatoy-shadow-lg: 0 12px 32px rgb(0 0 0 / 0.5);
 
@@ -68,6 +69,7 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
+  --color-warning: var(--yatoy-warning);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
