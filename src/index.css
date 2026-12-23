@@ -3,27 +3,27 @@
 @import 'shadcn/tailwind.css';
 
 :root {
-  color-scheme: light;
+  color-scheme: dark;
 
   --yatoy-primary: #6366f1;
   --yatoy-primary-hover: #4f46e5;
   --yatoy-primary-active: #4338ca;
   --yatoy-primary-light: #818cf8;
-  --yatoy-primary-subtle: #eef2ff;
-  --yatoy-primary-muted: #c7d2fe;
+  --yatoy-primary-subtle: #1e1b4b;
+  --yatoy-primary-muted: #4338ca;
   --yatoy-primary-dark: #312e81;
-  --yatoy-background: #f8fafc;
-  --yatoy-surface: #ffffff;
-  --yatoy-surface-subtle: #f1f5f9;
-  --yatoy-text-primary: #0f172a;
-  --yatoy-text-secondary: #475569;
-  --yatoy-text-muted: #64748b;
-  --yatoy-text-disabled: #94a3b8;
-  --yatoy-border: #e2e8f0;
-  --yatoy-border-strong: #cbd5e1;
+  --yatoy-background: #0f172a;
+  --yatoy-surface: #1e293b;
+  --yatoy-surface-subtle: #334155;
+  --yatoy-text-primary: #f8fafc;
+  --yatoy-text-secondary: #cbd5e1;
+  --yatoy-text-muted: #94a3b8;
+  --yatoy-text-disabled: #64748b;
+  --yatoy-border: #334155;
+  --yatoy-border-strong: #475569;
   --yatoy-danger: #ef4444;
-  --yatoy-shadow-xs: 0 1px 2px rgb(15 23 42 / 0.04);
-  --yatoy-shadow-lg: 0 12px 32px rgb(15 23 42 / 0.12);
+  --yatoy-shadow-xs: 0 1px 2px rgb(0 0 0 / 0.3);
+  --yatoy-shadow-lg: 0 12px 32px rgb(0 0 0 / 0.5);
 
   --background: var(--yatoy-background);
   --foreground: var(--yatoy-text-primary);
@@ -32,7 +32,7 @@
   --popover: var(--yatoy-surface);
   --popover-foreground: var(--yatoy-text-primary);
   --primary: var(--yatoy-primary);
-  --primary-foreground: var(--yatoy-surface);
+  --primary-foreground: var(--yatoy-text-primary);
   --secondary: var(--yatoy-surface-subtle);
   --secondary-foreground: var(--yatoy-text-secondary);
   --muted: var(--yatoy-surface-subtle);

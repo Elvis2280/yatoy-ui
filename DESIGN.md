@@ -1,6 +1,6 @@
 # YaToy Design System
 
-> **Theme:** Light  
+> **Theme:** dark  
 > **Visual direction:** Calm productivity, clear hierarchy, quiet surfaces, focused indigo accents
 
 YaToy uses an airy, near-white interface with restrained indigo accents and soft slate neutrals.

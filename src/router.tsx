@@ -6,6 +6,8 @@ import {
 } from '@tanstack/react-router'
 
 import App from '@/App'
+import { useSessionStore } from '@/context/auth/session.store'
+import { DashboardPage } from '@/features/dashboard/pages/dashboard-page'
 import { LoginPage } from '@/features/auth/pages/login-page'
 import { SignupPage } from '@/features/auth/pages/signup-page'
 
@@ -33,7 +35,23 @@ const signupRoute = createRoute({
   component: SignupPage,
 })
 
-const routeTree = rootRoute.addChildren([indexRoute, loginRoute, signupRoute])
+const dashboardRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '/dashboard',
+  beforeLoad: () => {
+    if (!useSessionStore.getState().isAuthenticated) {
+      throw redirect({ to: '/login' })
+    }
+  },
+  component: DashboardPage,
+})
+
+const routeTree = rootRoute.addChildren([
+  indexRoute,
+  loginRoute,
+  signupRoute,
+  dashboardRoute,
+])
 
 export const router = createRouter({ routeTree })
 
